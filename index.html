@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova — запускайте продукты быстрее</title>
+  <meta name="description" content="Современная платформа для команд, которые хотят запускать продукты быстрее и без лишних компромиссов." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#" class="logo">
+        <span class="logo-mark"></span>
+        <span>Nova</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Возможности</a>
+        <a href="#how">Как это работает</a>
+        <a href="#pricing">Цены</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#" class="btn btn-ghost">Войти</a>
+        <a href="#cta" class="btn btn-primary">Начать бесплатно</a>
+      </div>
+      <button class="nav-toggle" aria-label="Меню" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Новое · v2.0 уже доступна</span>
+          <h1>Запускайте продукты <span class="grad">в 10 раз быстрее</span></h1>
+          <p class="lead">
+            Nova — это платформа для продуктовых команд: от идеи до релиза в одном инструменте.
+            Без хаоса, без лишних встреч, без потерянных задач.
+          </p>
+          <div class="hero-cta">
+            <a href="#cta" class="btn btn-primary btn-lg">Начать бесплатно</a>
+            <a href="#how" class="btn btn-ghost btn-lg">Посмотреть демо →</a>
+          </div>
+          <div class="hero-meta">
+            <div class="avatars">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <p>Более <strong>12 000+</strong> команд уже с нами</p>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="card card-main">
+            <div class="card-head">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="card-title">nova / dashboard</span>
+            </div>
+            <div class="card-body">
+              <div class="metric">
+                <span class="metric-label">Активные пользователи</span>
+                <span class="metric-value">28 412</span>
+                <span class="metric-delta up">▲ 12.4%</span>
+              </div>
+              <div class="bars">
+                <div style="--h:40%"></div>
+                <div style="--h:65%"></div>
+                <div style="--h:50%"></div>
+                <div style="--h:80%"></div>
+                <div style="--h:72%"></div>
+                <div style="--h:90%"></div>
+                <div style="--h:60%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="card card-float">
+            <div class="float-icon">✓</div>
+            <div>
+              <div class="float-title">Релиз готов</div>
+              <div class="float-sub">Деплой завершён за 1m 24s</div>
+            </div>
+          </div>
+          <div class="card card-pill">
+            <span class="pill-dot"></span> 99.99% uptime
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="logos">
+      <div class="container">
+        <p class="logos-title">Нам доверяют команды из:</p>
+        <div class="logos-row">
+          <span>Stripe</span>
+          <span>Linear</span>
+          <span>Vercel</span>
+          <span>Notion</span>
+          <span>Figma</span>
+          <span>Loom</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Возможности</span>
+          <h2>Всё, что нужно вашей команде</h2>
+          <p class="muted">Один инструмент вместо десяти. Меньше переключений, больше дела.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature">
+            <div class="feat-icon">⚡</div>
+            <h3>Молниеносная скорость</h3>
+            <p>Интерфейс мгновенно реагирует на любое действие. Никаких загрузок и спиннеров.</p>
+          </article>
+          <article class="feature">
+            <div class="feat-icon">🔒</div>
+            <h3>Безопасность по умолчанию</h3>
+            <p>SOC 2, SSO, шифрование данных. Защита уровня банка — без настроек с вашей стороны.</p>
+          </article>
+          <article class="feature">
+            <div class="feat-icon">🤝</div>
+            <h3>Совместная работа</h3>
+            <p>Комментарии, упоминания, live-курсоры. Работайте вместе так же легко, как в Figma.</p>
+          </article>
+          <article class="feature">
+            <div class="feat-icon">📊</div>
+            <h3>Аналитика в реальном времени</h3>
+            <p>Метрики продукта и команды на одном экране. Принимайте решения на основе данных.</p>
+          </article>
+          <article class="feature">
+            <div class="feat-icon">🧩</div>
+            <h3>200+ интеграций</h3>
+            <p>Slack, GitHub, Jira, Figma, Notion и десятки других. Подключение в один клик.</p>
+          </article>
+          <article class="feature">
+            <div class="feat-icon">🤖</div>
+            <h3>AI-помощник</h3>
+            <p>Автоматизируйте рутину: саммари встреч, написание задач, поиск по базе знаний.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="how">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Как это работает</span>
+          <h2>Три шага до запуска</h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">01</span>
+            <h3>Создайте проект</h3>
+            <p>Регистрация занимает 30 секунд. Не требуется кредитная карта.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">02</span>
+            <h3>Пригласите команду</h3>
+            <p>Один клик — и вся команда внутри. Импорт из Slack или Google Workspace.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <h3>Запустите продукт</h3>
+            <p>Управляйте задачами, релизами и метриками в одном месте. Без шума.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonial">
+      <div class="container">
+        <blockquote>
+          <p>«Nova заменила нам Jira, Notion и половину Slack-чатов. Команда стала в два раза продуктивнее, а митингов — в три раза меньше.»</p>
+          <footer>
+            <div class="avatar"></div>
+            <div>
+              <strong>Анна Соколова</strong>
+              <span>CPO, Northwind</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Цены</span>
+          <h2>Простые тарифы</h2>
+          <p class="muted">Платите только за то, чем пользуетесь. Отмена в любой момент.</p>
+        </div>
+        <div class="plans">
+          <div class="plan">
+            <h3>Старт</h3>
+            <p class="plan-desc">Для небольших команд и пет-проектов</p>
+            <div class="price"><span class="amount">0 ₽</span><span class="period">/мес</span></div>
+            <ul>
+              <li>До 5 пользователей</li>
+              <li>3 проекта</li>
+              <li>Базовые интеграции</li>
+              <li>Email-поддержка</li>
+            </ul>
+            <a href="#cta" class="btn btn-ghost btn-block">Начать</a>
+          </div>
+          <div class="plan plan-featured">
+            <span class="badge">Популярный</span>
+            <h3>Команда</h3>
+            <p class="plan-desc">Для растущих продуктовых команд</p>
+            <div class="price"><span class="amount">990 ₽</span><span class="period">/пользователь/мес</span></div>
+            <ul>
+              <li>Неограниченные проекты</li>
+              <li>Все интеграции</li>
+              <li>AI-помощник</li>
+              <li>Приоритетная поддержка</li>
+              <li>SSO и продвинутые права</li>
+            </ul>
+            <a href="#cta" class="btn btn-primary btn-block">Попробовать 14 дней</a>
+          </div>
+          <div class="plan">
+            <h3>Бизнес</h3>
+            <p class="plan-desc">Для крупных компаний</p>
+            <div class="price"><span class="amount">По запросу</span></div>
+            <ul>
+              <li>Всё из тарифа «Команда»</li>
+              <li>Выделенный менеджер</li>
+              <li>SLA 99.99%</li>
+              <li>On-premise опция</li>
+              <li>Аудит и compliance</li>
+            </ul>
+            <a href="#cta" class="btn btn-ghost btn-block">Связаться</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2>Частые вопросы</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Можно ли попробовать бесплатно?</summary>
+            <p>Да, у нас есть бессрочный бесплатный тариф «Старт» и 14-дневный триал на «Команду» без привязки карты.</p>
+          </details>
+          <details>
+            <summary>Где хранятся мои данные?</summary>
+            <p>Данные размещаются в дата-центрах уровня Tier III в ЕС. Бэкапы каждые 6 часов, шифрование AES-256.</p>
+          </details>
+          <details>
+            <summary>Есть ли мобильное приложение?</summary>
+            <p>Да, мы поддерживаем iOS и Android. Приложение работает офлайн и синхронизируется автоматически.</p>
+          </details>
+          <details>
+            <summary>Как отменить подписку?</summary>
+            <p>В один клик в настройках аккаунта. Никаких звонков и долгих переписок с поддержкой.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="cta">
+      <div class="container cta-inner">
+        <h2>Готовы запустить быстрее?</h2>
+        <p>Присоединяйтесь к тысячам команд, которые уже используют Nova каждый день.</p>
+        <form class="cta-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Спасибо! ✓'">
+          <input type="email" placeholder="your@email.com" required />
+          <button type="submit" class="btn btn-primary btn-lg">Начать бесплатно</button>
+        </form>
+        <p class="muted small">Без кредитной карты · Отмена в один клик</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo">
+          <span class="logo-mark"></span>
+          <span>Nova</span>
+        </a>
+        <p class="muted small">Платформа для продуктовых команд нового поколения.</p>
+      </div>
+      <div>
+        <h4>Продукт</h4>
+        <a href="#features">Возможности</a>
+        <a href="#pricing">Цены</a>
+        <a href="#">Roadmap</a>
+        <a href="#">Changelog</a>
+      </div>
+      <div>
+        <h4>Компания</h4>
+        <a href="#">О нас</a>
+        <a href="#">Блог</a>
+        <a href="#">Карьера</a>
+        <a href="#">Контакты</a>
+      </div>
+      <div>
+        <h4>Документы</h4>
+        <a href="#">Условия</a>
+        <a href="#">Приватность</a>
+        <a href="#">Безопасность</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Nova. Все права защищены.</span>
+      <span>Сделано с ♥ для команд</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
